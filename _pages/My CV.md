@@ -90,6 +90,7 @@ document
 
 ### Publications
 **_Research Articles:_**
+
 (7) **Zhang, H.**; Baidya, L.; Nguyen, H. T. Heterogeneous RNA Dynamics in Temperature-Driven RNA Condensate is Coupled with Ion Dynamics. _In Preparation_
 
 (6) **Zhang, H.**; Baidya, L.; Nguyen, H. T. Molecular simulation of ion-mediated phase separation and structural organization in RNA condensates. _Under Review_.
