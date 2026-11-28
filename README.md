@@ -67,7 +67,7 @@
 <div class="profile-container">
 
   <div class="hero-section">
-    <img src="headshot.JPEG" 
+    <img src="headshot-peter.jpeg" 
          alt="Headshot of Peter Zhang" 
          class="profile-img" />
 
