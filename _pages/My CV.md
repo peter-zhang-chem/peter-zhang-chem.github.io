@@ -89,13 +89,13 @@ document
 * Schrödinger - Free Energy Calculations for Drug Design with FEP+. Oct 2025.
 
 ### Publications
-**_Research Articles:_**
+**_Research Articles (\* indicates co-first author):_**
 
-(7) **Zhang, H.**; Baidya, L.; Nguyen, H. T. Heterogeneous RNA Dynamics in Temperature-Driven RNA Condensate is Coupled with Ion Dynamics. _In Preparation_
+(7) **Zhang, H.***; Baidya, L.\*; Nguyen, H. T. Heterogeneous RNA Dynamics in Temperature-Driven RNA Condensate is Coupled with Ion Dynamics. _Submitted_.
 
-(6) **Zhang, H.**; Baidya, L.; Nguyen, H. T. Molecular simulation of ion-mediated phase separation and structural organization in RNA condensates. _Under Review_.
+(6) **Zhang, H.***; Baidya, L.\*; Nguyen, H. T. Molecular simulation of ion-mediated phase separation and structural organization in RNA condensates. _J. Chem. Theory Comput._, _Accepted_. [biorxiv](https://www.biorxiv.org/content/10.64898/2026.11.13.766555v1.abstract)
 
-(5) Mohanta, D.; **Zhang, H.**; Thirumalai, D.; Nguyen, H. T. Molecular origins of heterogeneous aging and spatial organization of RNA condensate. _Under Review_. [biorxiv](https://www.biorxiv.org/content/10.64898/2026.08.27.747560v1.abstract)
+(5) Mohanta, D.; **Zhang, H.**; Thirumalai, D.; Nguyen, H. T. Molecular origins of heterogeneous aging and spatial organization of RNA condensate. _PNAS_, _Accepted_. [biorxiv](https://www.biorxiv.org/content/10.64898/2026.08.27.747560v1.abstract)
 
 (4) **Zhang, H.**; Maity, H.; Nguyen T. H. Temperature-Dependent Ion Migration Underlies Sequence-Specific RNA Collapse. _Biophys. J._. **2026**, _125_, 3456–3470. [pdf](https://drive.google.com/file/d/1lj2rA4PI9TI1EFEWOaDB21HaICu4SG9c/view?usp=sharing) 
  
@@ -107,10 +107,9 @@ document
 
 **_Review Articles:_**
 
-(2) **Zhang, H.**; Nguyen, H. T. Multiscale Models of Nucleic Acid–Driven Assembly and Biomolecular
-Condensation. _In Preparation_
+(2) **Zhang, H.**; Nguyen, H. T. Multiscale Models of Nucleic Acid–Driven Assembly and Biomolecular Condensation. _In Preparation_.
 
-(1) **Zhang, H.**; Abidakun, O.; Nguyen, H. T. Molecular Insights into the Regulation of RNA Conformational Transitions : Ensembles, Dynamics, and Cellular Heterogeneity. _In Preparation_
+(1) **Zhang, H.**; Abidakun, O.; Nguyen, H. T. Molecular Insights into the Regulation of RNA Conformational Transitions. _In Preparation_.
 
 **_Book Chapters:_**
 
@@ -118,6 +117,8 @@ Condensation. _In Preparation_
 
 
 ### Presentations
+* **Zhang, H.**; Bonilla, L.S. *Quantitative Cryo-EM-Derived Ensembles to Dissect the Mechanisms of Multifunctional Viral RNAs.* **Oral Presentation.** Charles M. Rice Group Meeting, Rockefeller University, New York, NY, Dec 2026.
+
 * **Zhang, H.**; Nguyen, H.T. *RNA Collapse and Condensate Formation Tuned by Temperature and Counterions.* **Poster Presentation.** Biophysical Society Meeting, San Francisco, CA, Feb 2026.
 
 * **Zhang, H.**; Nguyen, H.T. *Coarse-grained Simulation of ssRNA.* **Oral Presentation.** MDAnalysis UGM, Tucson, AZ, Nov 2025.
@@ -148,6 +149,7 @@ Condensation. _In Preparation_
 * General Chemistry - Fall 2021, Fall 2025
 
 ### Honors & Awards
+- **Dr. James J. \& Margaret S. Eberl Fellowship**, University at Buffalo - Fall
 - **John Rys Fellowship**, University at Buffalo - Summer 2026  
   Awarded; declined in favor of research appointment at Rockefeller University  
 - **Employee of the Month**, Enveda Biosciences - Summer 2025  
