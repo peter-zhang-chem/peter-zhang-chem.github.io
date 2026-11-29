@@ -6,7 +6,7 @@ category: Jekyll
 layout: post
 ---
 
-<button
+<!-- <button
   type="button"
   id="cv-download-button"
   class="cv-download-button">
@@ -21,7 +21,7 @@ document
   .addEventListener("click", async function () {
     const button = this;
     const status = document.getElementById("cv-download-status");
-    const pdfUrl = "{{ '/assets/Peter_CV_2026.pdf' | relative_url }}";
+    const pdfUrl = "{{ '/assets/Peter_CV_2027.pdf' | relative_url }}";
 
     button.disabled = true;
     button.textContent = "Preparing download…";
@@ -59,7 +59,8 @@ document
       button.textContent = "↓ Download CV";
     }
   });
-</script>
+</script> -->
+[![Download CV](https://img.shields.io/badge/Download-CV-red?style=for-the-badge)](/assets/Peter_CV_2027.pdf)
 
 ### Academic Research Experience
 - **Research Fellow**, Rockefeller University (Host: [Steve Bonilla](https://www.rockefeller.edu/our-scientists/heads-of-laboratories/12052-steve-l-bonilla/)) – May 2026 to Present
