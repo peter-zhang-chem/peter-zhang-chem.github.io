@@ -6,26 +6,30 @@ category: Jekyll
 layout: post
 ---
 
-<!-- <button
+<button
   type="button"
   id="cv-download-button"
-  class="cv-download-button">
-  ↓ Download CV
+  style="background: transparent; border: none; padding: 0; cursor: pointer;">
+  <img
+    src="https://img.shields.io/badge/Download-CV-red?style=for-the-badge"
+    alt="Download CV"
+    style="display: block; margin: 0;">
 </button>
 
-<p id="cv-download-status" class="cv-download-status" aria-live="polite"></p>
+<p id="cv-download-status" aria-live="polite"></p>
 
 <script>
 document
   .getElementById("cv-download-button")
   .addEventListener("click", async function () {
+
     const button = this;
     const status = document.getElementById("cv-download-status");
     const pdfUrl = "{{ '/assets/Peter_CV_2027.pdf' | relative_url }}";
 
     button.disabled = true;
-    button.textContent = "Preparing download…";
-    status.textContent = "";
+    button.style.opacity = "0.5";
+    status.textContent = "Preparing download…";
 
     try {
       const response = await fetch(pdfUrl);
@@ -49,29 +53,28 @@ document
 
       setTimeout(function () {
         URL.revokeObjectURL(blobUrl);
-      }, 1000);
+        status.textContent = "";
+      }, 3000);
+
     } catch (error) {
       console.error(error);
-      status.textContent = "Opening the PDF instead…";
-      // window.location.href = pdfUrl;
+      status.textContent = "Download failed. Please try again.";
+
     } finally {
       button.disabled = false;
-      button.textContent = "↓ Download CV";
+      button.style.opacity = "1";
     }
-  });
-</script> -->
-<a href="{{ '/assets/Peter_CV_2027.pdf' | relative_url }}" download="Peter_Zhang_CV.pdf">
-  <img src="https://img.shields.io/badge/Download-CV-red?style=for-the-badge" alt="Download CV">
-</a>
+});
+</script>
+
+### Industry Research Experience
+- **Platform Chemistry Intern**, [Enveda](https://enveda.com/) – May 2025 to August 2025 
 
 ### Academic Research Experience
 - **Research Fellow**, Rockefeller University (Host: [Steve Bonilla](https://www.rockefeller.edu/our-scientists/heads-of-laboratories/12052-steve-l-bonilla/)) – May 2026 to Present
 - **Doctoral Candidate**, University at Buffalo – September 2023 to Present
 - **Research Fellow**, [XSig](https://www.gettysburg.edu/offices/cross-disciplinary-science-institute/) – Summer 2018, 2019  
 - **Undergraduate Research**, Gettysburg College – January 2018 to May 2021  
-
-### Industry Research Experience
-- **Platform Chemistry Intern**, [Enveda](https://enveda.com/) – May 2025 to August 2025  
 
 ### Education
 * __The Rockefeller University__, New York, NY.
@@ -100,9 +103,9 @@ document
 
 (5) Mohanta, D.; **Zhang, H.**; Thirumalai, D.; Nguyen, H. T. Molecular origins of heterogeneous aging and spatial organization of RNA condensate. _PNAS_, _Accepted_. [biorxiv](https://www.biorxiv.org/content/10.64898/2026.08.27.747560v1.abstract)
 
-(4) **Zhang, H.**; Maity, H.; Nguyen T. H. Temperature-Dependent Ion Migration Underlies Sequence-Specific RNA Collapse. _Biophys. J._. **2026**, _125_, 3456–3470. [pdf](https://drive.google.com/file/d/1lj2rA4PI9TI1EFEWOaDB21HaICu4SG9c/view?usp=sharing) 
+(4) **Zhang, H.**; Maity, H.; Nguyen T. H. Temperature-Dependent Ion Migration Underlies Sequence-Specific RNA Collapse. _Biophys. J._ **2026**, _125_, 3456–3470. [pdf](https://drive.google.com/file/d/1lj2rA4PI9TI1EFEWOaDB21HaICu4SG9c/view?usp=sharing) 
  
-(3) Baidya, L.; **Zhang, H.**; Nguyen, H. T. Poly(ADP-Ribose) (PAR) Exhibits Ion-Dependent Structural Properties Distinct from RNA. _Nucleic Acids Res_ **2026**, _54 (6)_, gkag265. [pdf](https://drive.google.com/file/d/1XnAWzWrhvC-rKS__8QTFXUL4xpimZcSt/view?usp=sharing)
+(3) Baidya, L.; **Zhang, H.**; Nguyen, H. T. Poly(ADP-Ribose) (PAR) Exhibits Ion-Dependent Structural Properties Distinct from RNA. _Nucleic Acids Res._ **2026**, _54 (6)_, gkag265. [pdf](https://drive.google.com/file/d/1XnAWzWrhvC-rKS__8QTFXUL4xpimZcSt/view?usp=sharing)
 
 (2) Maity, H.; **Zhang, H.**; Thirumalai, D.; Nguyen, H. T. RNA Structural Complexity Dictates Its Ion Atmosphere. _J. Phys. Chem. Lett._ **2025**, 8393–8402. [pdf](https://drive.google.com/file/d/17H6vTtfJtpK7yu5TmXCpsvv7cPRlby3J/view?usp=sharing)
 
@@ -152,7 +155,7 @@ document
 * General Chemistry - Fall 2021, Fall 2025
 
 ### Honors & Awards
-- **Dr. James J. \& Margaret S. Eberl Fellowship**, University at Buffalo - Fall
+- **Dr. James J. & Margaret S. Eberl Fellowship**, University at Buffalo - Fall
 - **John Rys Fellowship**, University at Buffalo - Summer 2026  
   Awarded; declined in favor of research appointment at Rockefeller University  
 - **Employee of the Month**, Enveda Biosciences - Summer 2025  
