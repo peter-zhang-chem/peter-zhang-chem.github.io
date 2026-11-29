@@ -60,7 +60,9 @@ document
     }
   });
 </script> -->
-[![Download CV](https://img.shields.io/badge/Download-CV-red?style=for-the-badge)](/assets/Peter_CV_2027.pdf)
+<a href="{{ '/assets/Peter_CV_2027.pdf' | relative_url }}" download="Peter_Zhang_CV.pdf">
+  <img src="https://img.shields.io/badge/Download-CV-red?style=for-the-badge" alt="Download CV">
+</a>
 
 ### Academic Research Experience
 - **Research Fellow**, Rockefeller University (Host: [Steve Bonilla](https://www.rockefeller.edu/our-scientists/heads-of-laboratories/12052-steve-l-bonilla/)) – May 2026 to Present
