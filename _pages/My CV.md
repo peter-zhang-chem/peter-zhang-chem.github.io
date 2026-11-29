@@ -155,7 +155,7 @@ document
 * General Chemistry - Fall 2021, Fall 2025
 
 ### Honors & Awards
-- **Dr. James J. & Margaret S. Eberl Fellowship**, University at Buffalo - Fall
+- **Dr. James J. & Margaret S. Eberl Fellowship**, University at Buffalo - Fall 2026
 - **John Rys Fellowship**, University at Buffalo - Summer 2026  
   Awarded; declined in favor of research appointment at Rockefeller University  
 - **Employee of the Month**, Enveda Biosciences - Summer 2025  
