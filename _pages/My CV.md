@@ -99,7 +99,7 @@ document
 
 (7) **Zhang, H.***; Baidya, L.\*; Nguyen, H. T. Heterogeneous RNA Dynamics in Temperature-Driven RNA Condensate is Coupled with Ion Dynamics. _Submitted_.
 
-(6) **Zhang, H.***; Baidya, L.\*; Nguyen, H. T. Molecular simulation of ion-mediated phase separation and structural organization in RNA condensates. _J. Chem. Theory Comput._, _In Press_. [pdf](https://drive.google.com/file/d/1_lVcQP23JrwmEWJphNSlDizeI2seOIQ0/view?usp=sharing)
+(6) **Zhang, H.***; Baidya, L.\*; Nguyen, H. T. Molecular simulation of ion-mediated phase separation and structural organization in RNA condensates. _J. Chem. Theory Comput._, **2026**, _In Press_. [pdf](https://drive.google.com/file/d/1_lVcQP23JrwmEWJphNSlDizeI2seOIQ0/view?usp=sharing)
 
 (5) Mohanta, D.; **Zhang, H.**; Thirumalai, D.; Nguyen, H. T. Molecular origins of heterogeneous aging and spatial organization of RNA condensate. _PNAS_, **2026**, _123_ (49), e2615882123. [pdf](https://drive.google.com/file/d/1vPjy4VjpfM7qxlrsbAf-pNdBr8xELGS1/view?usp=sharing)
 
@@ -115,7 +115,7 @@ document
 
 (2) **Zhang, H.**; Nguyen, H. T. Multiscale Models of Nucleic Acid–Driven Assembly and Biomolecular Condensation. _In Preparation_.
 
-(1) **Zhang, H.**; Abidakun, O.; Nguyen, H. T. Molecular Insights into the Regulation of RNA Conformational Transitions. _In Preparation_.
+(1) **Zhang, H.**; Abidakun, O.; Nguyen, H. T. Molecular Insights into the Regulation of RNA Conformational Transitions. _Submitted_.
 
 **_Book Chapters:_**
 
