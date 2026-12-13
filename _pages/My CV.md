@@ -99,9 +99,9 @@ document
 
 (7) **Zhang, H.***; Baidya, L.\*; Nguyen, H. T. Heterogeneous RNA Dynamics in Temperature-Driven RNA Condensate is Coupled with Ion Dynamics. _Submitted_.
 
-(6) **Zhang, H.***; Baidya, L.\*; Nguyen, H. T. Molecular simulation of ion-mediated phase separation and structural organization in RNA condensates. _J. Chem. Theory Comput._, _Accepted_. [biorxiv](https://www.biorxiv.org/content/10.64898/2026.11.13.766555v1.abstract)
+(6) **Zhang, H.***; Baidya, L.\*; Nguyen, H. T. Molecular simulation of ion-mediated phase separation and structural organization in RNA condensates. _J. Chem. Theory Comput._, _In Press_. [pdf](https://drive.google.com/file/d/1_lVcQP23JrwmEWJphNSlDizeI2seOIQ0/view?usp=sharing)
 
-(5) Mohanta, D.; **Zhang, H.**; Thirumalai, D.; Nguyen, H. T. Molecular origins of heterogeneous aging and spatial organization of RNA condensate. _PNAS_, _Accepted_. [biorxiv](https://www.biorxiv.org/content/10.64898/2026.08.27.747560v1.abstract)
+(5) Mohanta, D.; **Zhang, H.**; Thirumalai, D.; Nguyen, H. T. Molecular origins of heterogeneous aging and spatial organization of RNA condensate. _PNAS_, **2026**, _123_ (49), e2615882123. [pdf](https://drive.google.com/file/d/1vPjy4VjpfM7qxlrsbAf-pNdBr8xELGS1/view?usp=sharing)
 
 (4) **Zhang, H.**; Maity, H.; Nguyen T. H. Temperature-Dependent Ion Migration Underlies Sequence-Specific RNA Collapse. _Biophys. J._ **2026**, _125_, 3456–3470. [pdf](https://drive.google.com/file/d/1lj2rA4PI9TI1EFEWOaDB21HaICu4SG9c/view?usp=sharing) 
  

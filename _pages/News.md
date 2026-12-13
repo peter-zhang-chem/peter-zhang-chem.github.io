@@ -6,6 +6,8 @@ category: Jekyll
 layout: post
 ---
 ## 2026
+**12/11/2026:** Proud to share our work on the molecular origin of lower-critical-solution-temperature phase separation of RNA! There are many analyeses that I love included in this paper, available now in [JCTC](https://pubs.acs.org/jctcce/article/doi/10.1021/acs.jctc.6c01889/5492529/Molecular-Simulation-of-Ion-Mediated-Phase)! [pdf](https://drive.google.com/file/d/1_lVcQP23JrwmEWJphNSlDizeI2seOIQ0/view?usp=sharing) \
+**12/01/2026:** Grateful to have had the oppourtunity to study the aging and spatial heterogeneity of CAG-repeat condensates, now published in [PNAS](https://www.pnas.org/doi/10.1073/pnas.2615882123)! The entanglement analyses were actually one of the earliest sets of calculations I ran in graduate school, and I am glad we were able to follow up on them and share them with the community! [pdf](https://drive.google.com/file/d/1vPjy4VjpfM7qxlrsbAf-pNdBr8xELGS1/view?usp=sharing) \
 **08/31/2026:** I am grateful to have the oppourtunity to extend my time at Rockefeller as a visiting research fellow. This will allow me to continue making progress with the RNA Heterogeneity problem and Cryo-EM image analysis development. Let's do it! \
 **05/20/2026:** A portion of my Ph.D. thesis work is now published in the [Biophysical Journal](https://www.cell.com/biophysj/abstract/S0006-3495(26)00366-8?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0006349526003668%3Fshowall%3Dtrue)! [pdf](https://drive.google.com/file/d/1lj2rA4PI9TI1EFEWOaDB21HaICu4SG9c/view?usp=sharing) \
 **05/18/2026:** Started my summer fellowship at the Rockefeller University in the [Bonilla Lab](https://www.bonillalab.org/)! \
